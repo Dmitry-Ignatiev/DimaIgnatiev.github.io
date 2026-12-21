@@ -1,0 +1,9 @@
+title: Dmitry Ignatiev
+tagline: Software Developer
+description: "Portfolio of Dmitry Ignatiev, software developer and data analyst: full-stack, data and AI projects."
+lang: en
+stylesheet: /assets/css/style.css
+
+exclude:
+  - tests
+  - README.md
