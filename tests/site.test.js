@@ -17,3 +17,7 @@ test('every local file linked from the page exists', () => {
     assert.ok(fs.existsSync(path || '.'), `Missing file: ${url}`);
   }
 });
+test('page has images and links to check', () => {
+  assert.ok(/<img\b/i.test(html), 'No <img> tags found');
+  assert.ok(/(?:src|href)="/i.test(html), 'No src or href found');
+});
